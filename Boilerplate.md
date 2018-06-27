@@ -1,6 +1,3 @@
-Boilerplate
-============
-
 To begin with, you have to create a main file. I usually call my start scripts **main.py**.
 
 ```python
@@ -15,3 +12,4 @@ while True:
 	# updating
 	window.update()
 ```
+test
