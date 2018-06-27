@@ -1,0 +1,1 @@
+For more information about working with [environment variables](https://docs.python.org/2/using/windows.html#excursus-setting-environment-variables) and the [**sys.path**](https://docs.python.org/2/using/windows.html#finding-modules) module, consider reading the [python documentation](https://docs.python.org/2/using/windows.html).
