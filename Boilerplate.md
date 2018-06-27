@@ -12,4 +12,3 @@ while True:
 	# updating
 	window.update()
 ```
-test
