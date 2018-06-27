@@ -1,7 +1,7 @@
 Boilerplate
 ============
 
-To begin with, you have to create a main file. i usually call my start scripts **main.py**.
+To begin with, you have to create a main file. I usually call my start scripts **main.py**.
 
 ```python
 # everything pygame does, is stored in this single module
