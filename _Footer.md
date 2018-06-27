@@ -1,1 +1,1 @@
-This repository is still heavily under development. Using it now wouldn't bring you any efforts yet. Consider it as a fun repository.
+This repository is still heavily under development. Using it now wouldn't bring you any efforts yet. Consider it as an embryo.
