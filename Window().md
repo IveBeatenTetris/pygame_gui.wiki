@@ -1,0 +1,1 @@
+The Window() element is tue actual pygame app. 
