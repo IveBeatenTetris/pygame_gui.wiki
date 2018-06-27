@@ -13,4 +13,8 @@ while True:
 	window.update()
 ```
 
-This is the most easiest way to conduct to a working pygame app.
+This is the easiest way to conduct to a working pygame app.
+
+For myself, i'm used to put every library in a global directory called '**libs/**' and mention this folder in the python environment. This way python automatically adds the whole folders content to its working environment.
+
+For more information about working with environment variables and the **sys.path** module, consider reading the python documentation.
