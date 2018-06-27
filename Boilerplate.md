@@ -12,3 +12,5 @@ while True:
 	# updating
 	window.update()
 ```
+
+This is the most easiest way to conduct to a working pygame app.
