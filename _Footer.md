@@ -1,1 +1,1 @@
-This repository is still heavily under development. Using it now wouldn't bring you any efforts yet. Consider it as an early access. It is usable though.
+This repository is still heavily under development. Using it now wouldn't bring you any benefits yet. Consider it as an early access. It is usable though.
